@@ -1,3 +1,0 @@
-../Core/Src/communication.c:7:6:communication_setup	8	static
-../Core/Src/communication.c:12:6:communication_process	8	static
-../Core/Src/communication.c:21:13:communication_send	8	static
